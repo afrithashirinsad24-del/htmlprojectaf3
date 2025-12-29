@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect | Chat UI</title>
+    <link rel="stylesheet" href="task4.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Chats</h2>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search messages...">
+                </div>
+            </div>
+            <div class="user-list">
+                <div class="user-item active">
+                    <div class="avatar">AS</div>
+                    <div class="user-info">
+                        <h4>Afritha Shirin</h4>
+                        <p>Sent a file • 2m</p>
+                    </div>
+                </div>
+                <div class="user-item">
+                    <div class="avatar" style="background: #fbbf24;">JD</div>
+                    <div class="user-info">
+                        <h4>John Doe</h4>
+                        <p>See you tomorrow!</p>
+                    </div>
+                </div>
+                </div>
+        </aside>
+
+        <main class="chat-area">
+            <header class="chat-header">
+                <div class="header-user">
+                    <div class="avatar">AS</div>
+                    <div>
+                        <h3>Afritha Shirin</h3>
+                        <span class="status">Online</span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button>📞</button>
+                    <button>🎥</button>
+                </div>
+            </header>
+
+            <div class="message-history" id="chat-box">
+                <div class="msg incoming">
+                    <p>Hey! How is the new SaaS project coming along?</p>
+                    <span class="time">10:45 AM</span>
+                </div>
+                <div class="msg outgoing">
+                    <p>It's going great! Just finished the responsive UI for the dashboard.</p>
+                    <span class="time">10:46 AM</span>
+                </div>
+                <div class="msg incoming">
+                    <p>That's awesome. Can you share the mockup?</p>
+                    <span class="time">10:47 AM</span>
+                </div>
+            </div>
+
+            <footer class="chat-input">
+                <button class="attach-btn">+</button>
+                <input type="text" id="msg-input" placeholder="Type a message...">
+                <button class="send-btn" onclick="sendMessage()">Send</button>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
